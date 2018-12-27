@@ -1,3 +1,4 @@
+```
 import java.util.Scanner;
  
 class A {
@@ -6,3 +7,4 @@ class A {
         stdIn.nextInt();
     }
 }
+```
